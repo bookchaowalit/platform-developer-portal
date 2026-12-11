@@ -1,0 +1,21 @@
+/* Design floor (ADR-0007): skip link and a visible keyboard focus ring. */
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -60px;
+  z-index: 2000;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1f2937;
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
