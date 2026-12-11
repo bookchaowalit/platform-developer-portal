@@ -53,7 +53,7 @@ jobs:
   design-floor:
     uses: bookchaowalit/platform-ci-workflows/.github/workflows/design-floor.yml@3c5e72882cb0f65269df2903d38c891004f2cdd9 # v1.6.11
     with:
-      node-version: "22"
+      node-version: '22'
       install-command: node .yarn/releases/yarn-4.13.0.cjs install --immutable
       build-command: node .yarn/releases/yarn-4.13.0.cjs workspace app build
       build-env: NODE_OPTIONS=--max-old-space-size=4096
