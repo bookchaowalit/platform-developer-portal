@@ -10,10 +10,17 @@ export function SoloSignInPage(props: SignInPageProps) {
   const config = useApi(configApiRef);
   const environment = config.getOptionalString('auth.environment');
   return (
-    <SignInPage
-      {...props}
-      title="Solo Empire"
-      providers={signInProviders(environment)}
-    />
+    <>
+      <a className="skip-link" href="#main">
+        Skip to sign in
+      </a>
+      <div id="main">
+        <SignInPage
+          {...props}
+          title="Solo Empire"
+          providers={signInProviders(environment)}
+        />
+      </div>
+    </>
   );
 }
