@@ -27,3 +27,179 @@ vulnerabilities:
       4.14.1 moves to msal-node ^7.1.0 but is still inside the 7-day npmMinimalAgeGate. The portal
       configures no Azure integration and never calls acquireTokenByCode. Bump @azure/identity once
       the age gate allows it, then drop this entry (see osv-scanner.toml).
+  - id: CVE-2026-139998
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      react-router 6.30.6 matchPath ReDoS (GHSA-x8j4-g9rr-8j87), fixed only in 7.18.3; Backstage pins
+      react-router 6. Client-side only: a crafted URL stalls the tab of whoever opens it. Reviewed
+      2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140118
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140119
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140229
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140230
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140231
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140234
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140235
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140236
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140238
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140239
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140240
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140241
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140244
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140245
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140246
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140247
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140248
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140249
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140250
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140251
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
+  - id: CVE-2026-140252
+    paths:
+      - yarn.lock
+    expired_at: 2027-01-17
+    statement: >-
+      tar 7.5.24 (latest 7.x); fixed only in tar 8, a rewrite. Backstage 1.56.5 and the latest
+      @backstage/backend-defaults still require tar ^7.5.21 and call its API directly. The UrlReader
+      unpacks archives from the configured SCM integrations only. Reviewed 2026-12-11; see osv-scanner.toml.
