@@ -46,12 +46,12 @@ jobs:
         run: yarn build:backend
 
   security:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@493a7f5c322219e61245cf17f1fa34de2c35a22b # v1.6.6
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@fed89ab002af9e6ae3d4772f4c34c6c4c6d96c21 # v1.8.3
 
   # ADR-0007 design floor (12 rules, 5 widths) on the built sign-in page, the only public route.
   # Yarn Berry, so install and build are run with the repo's own bundled Yarn release.
   design-floor:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/design-floor.yml@3c5e72882cb0f65269df2903d38c891004f2cdd9 # v1.6.11
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/design-floor.yml@fed89ab002af9e6ae3d4772f4c34c6c4c6d96c21 # v1.8.3
     with:
       node-version: '22'
       install-command: node .yarn/releases/yarn-4.13.0.cjs install --immutable
